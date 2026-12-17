@@ -6,7 +6,7 @@ from pathlib import Path
 
 LINE = (
     'In my defense, `* * * * *` looked like a five-star review, '
-    'not "once a month" — so I performed every single minute.'
+    'not "once a month" — so I took an encore every minute.'
 )
 
 
